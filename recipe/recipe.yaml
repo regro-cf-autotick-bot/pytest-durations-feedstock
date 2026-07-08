@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.6.1"
+  version: "1.7.0"
   python_min: "3.9"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pytest-durations/pytest_durations-${{ version }}.tar.gz
-  sha256: bc43fbabb1fef6bb75766d35a6bf142c1e153fef01677ccd4705cc376bf2be34
+  sha256: a7988555da405058b27201d5156ac75b34d79db114441826e7a364444912aa79
 
 build:
   number: 0
